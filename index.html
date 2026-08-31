@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="bn" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital AI Academy — Digital Skills for a Smarter Future</title>
+<meta name="description" content="Digital AI Academy — সহজভাবে শিখুন Digital Marketing, AI Tools এবং Future-Ready Digital Skills, by Nusrat Jahan Shraboni.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="nav-wrap container">
+    <a href="#home" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="34" height="34">
+          <circle cx="20" cy="20" r="3.2" fill="currentColor"/>
+          <circle cx="6" cy="10" r="2.4" fill="currentColor" opacity="0.85"/>
+          <circle cx="34" cy="10" r="2.4" fill="currentColor" opacity="0.85"/>
+          <circle cx="6" cy="30" r="2.4" fill="currentColor" opacity="0.55"/>
+          <circle cx="34" cy="30" r="2.4" fill="currentColor" opacity="0.55"/>
+          <path d="M20 20 L6 10 M20 20 L34 10 M20 20 L6 30 M20 20 L34 30" stroke="currentColor" stroke-width="1.3" opacity="0.6"/>
+        </svg>
+      </span>
+      <span class="brand-text">Digital AI Academy</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About Me</a></li>
+        <li><a href="#blog" class="nav-link">Blog</a></li>
+        <li><a href="#ai-tools" class="nav-link">AI Tools</a></li>
+        <li><a href="#digital-marketing" class="nav-link">Digital Marketing</a></li>
+        <li><a href="#featured-articles" class="nav-link">Tips &amp; Tutorials</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle light / dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="19" height="19"><path fill="currentColor" d="M12 4.5a1 1 0 011-1h.01a1 1 0 010 2H13a1 1 0 01-1-1zm0 15a1 1 0 011-1h.01a1 1 0 010 2H13a1 1 0 01-1-1zM4.5 12a1 1 0 011-1v.01a1 1 0 01-2 0V12a1 1 0 011-1zm15 0a1 1 0 011-1v.01a1 1 0 01-2 0V12a1 1 0 011-1zM6.34 6.34a1 1 0 011.41 0l.01.01a1 1 0 11-1.42 1.41l-.01-.01a1 1 0 010-1.41zm10.6 10.6a1 1 0 011.41 0l.01.01a1 1 0 11-1.42 1.41l-.01-.01a1 1 0 010-1.41zM6.34 17.66a1 1 0 010-1.41l.01-.01a1 1 0 111.41 1.42l-.01.01a1 1 0 01-1.41 0zM16.94 6.35a1 1 0 010-1.41l.01-.01a1 1 0 111.41 1.42l-.01.01a1 1 0 01-1.41 0zM12 7a5 5 0 100 10 5 5 0 000-10z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="19" height="19"><path fill="currentColor" d="M20.742 13.045a8.088 8.088 0 01-2.077.273c-4.508 0-8.16-3.653-8.16-8.16 0-.71.09-1.4.261-2.06a.75.75 0 00-.982-.898A10.05 10.05 0 002 12.005C2 17.53 6.477 22 12.007 22c4.62 0 8.516-3.11 9.712-7.35a.75.75 0 00-.977-.905z"/></svg>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-grid container">
+      <div class="hero-copy">
+        <p class="eyebrow">Digital AI Academy</p>
+        <h1>Learn Digital Marketing &amp; AI in Bangla</h1>
+        <p class="hero-sub">সহজভাবে শিখুন Digital Marketing, AI Tools এবং Future-Ready Digital Skills।</p>
+        <div class="hero-actions">
+          <a href="#featured-articles" class="btn btn-primary">Explore Blog</a>
+          <a href="#ai-tools" class="btn btn-ghost">Learn AI Tools</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>৮+</strong><span>Blog Categories</span></div>
+          <div><strong>৬+</strong><span>AI Tools Covered</span></div>
+          <div><strong>Bangla + English</strong><span>Beginner Friendly</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <canvas id="networkCanvas" aria-hidden="true"></canvas>
+        <div class="hero-card">
+          <span class="dot"></span>
+          <p>AI + Digital Marketing<br>একসাথে শেখার জায়গা</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-media">
+        <div class="about-photo-frame">
+          <img src="assets/founder.jpg" alt="Nusrat Jahan Shraboni — Founder of Digital AI Academy" class="about-photo">
+        </div>
+        <div class="about-tag">Student · Digital Marketing Enthusiast</div>
+      </div>
+
+      <div class="about-copy">
+        <p class="eyebrow">About Nusrat Jahan Shraboni</p>
+        <h2>About Nusrat Jahan Shraboni</h2>
+        <p>আমি Nusrat Jahan Shraboni। আমি একজন Student এবং Digital Marketing Enthusiast। পাশাপাশি আমি AI Tools নিয়ে কাজ করতে এবং নতুন নতুন Digital Skills শিখতে ভালোবাসি।</p>
+        <p>বর্তমান Digital যুগে Digital Marketing এবং Artificial Intelligence আমাদের কাজ ও ক্যারিয়ারের জন্য অত্যন্ত গুরুত্বপূর্ণ। তাই আমার লক্ষ্য হলো সহজ এবং সাবলীল ভাষায় মানুষকে Digital Marketing, AI Tools এবং প্রয়োজনীয় Digital Skills সম্পর্কে শেখানো।</p>
+        <p>Digital AI Academy-এর মাধ্যমে আমি Digital Marketing Tips, Social Media Marketing, AI Tools, Content Creation, SEO, Freelancing এবং নতুন Digital Technologies সম্পর্কে নিয়মিত তথ্য ও শেখার সুযোগ শেয়ার করতে চাই।</p>
+        <p>আমার বিশ্বাস, সঠিক জ্ঞান এবং Digital Skills থাকলে যে কেউ নিজের ক্যারিয়ার ও ভবিষ্যৎ আরও সুন্দরভাবে গড়ে তুলতে পারে।</p>
+        <a href="#contact" class="btn btn-primary">Learn More About Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BLOG (categories + featured articles) ===== -->
+  <section class="blog-section" id="blog">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Explore by topic</p>
+        <h2>Blog Categories</h2>
+      </div>
+
+      <div class="category-grid" id="categoryGrid">
+        <button class="category-card active" data-filter="all">
+          <span class="cat-icon">✨</span><span>All Posts</span>
+        </button>
+        <button class="category-card" data-filter="Digital Marketing">
+          <span class="cat-icon">📈</span><span>Digital Marketing</span>
+        </button>
+        <button class="category-card" data-filter="Social Media Marketing">
+          <span class="cat-icon">📱</span><span>Social Media Marketing</span>
+        </button>
+        <button class="category-card" data-filter="AI Tools">
+          <span class="cat-icon">🤖</span><span>AI Tools</span>
+        </button>
+        <button class="category-card" data-filter="SEO">
+          <span class="cat-icon">🔍</span><span>SEO</span>
+        </button>
+        <button class="category-card" data-filter="Content Marketing">
+          <span class="cat-icon">✍️</span><span>Content Marketing</span>
+        </button>
+        <button class="category-card" data-filter="Freelancing">
+          <span class="cat-icon">💼</span><span>Freelancing</span>
+        </button>
+        <button class="category-card" data-filter="Tutorials">
+          <span class="cat-icon">🎓</span><span>Tutorials</span>
+        </button>
+        <button class="category-card" data-filter="Tips & Tricks">
+          <span class="cat-icon">💡</span><span>Tips &amp; Tricks</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="container" id="featured-articles">
+      <div class="section-head section-head-row">
+        <div>
+          <p class="eyebrow">Fresh from the academy</p>
+          <h2>Featured Articles</h2>
+        </div>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" width="17" height="17"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.51 6.51 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.51 6.51 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+          <input type="text" id="blogSearch" placeholder="Search articles / আর্টিকেল খুঁজুন...">
+        </div>
+      </div>
+
+      <div class="blog-grid" id="blogGrid">
+        <!-- injected by script.js -->
+      </div>
+      <p class="empty-state" id="blogEmpty" hidden>কোনো আর্টিকেল পাওয়া যায়নি। অন্য একটি ক্যাটাগরি বা কীওয়ার্ড দিয়ে চেষ্টা করুন।</p>
+    </div>
+  </section>
+
+  <!-- ===== AI TOOLS ===== -->
+  <section class="ai-tools" id="ai-tools">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Work smarter</p>
+        <h2>Popular AI Tools</h2>
+      </div>
+
+      <div class="tools-grid">
+        <div class="tool-card">
+          <div class="tool-icon" style="--tc:#10a37f">GPT</div>
+          <h3>ChatGPT</h3>
+          <p>লেখা, আইডিয়া এবং কনটেন্ট তৈরিতে সবচেয়ে জনপ্রিয় AI Chat Assistant।</p>
+          <a href="#" class="tool-link">Learn More →</a>
+        </div>
+        <div class="tool-card">
+          <div class="tool-icon" style="--tc:#8b3dff">Ca</div>
+          <h3>Canva AI</h3>
+          <p>Design অভিজ্ঞতা ছাড়াই প্রফেশনাল গ্রাফিক্স ও পোস্টার বানানোর AI টুল।</p>
+          <a href="#" class="tool-link">Learn More →</a>
+        </div>
+        <div class="tool-card">
+          <div class="tool-icon" style="--tc:#4285f4">Ge</div>
+          <h3>Google Gemini</h3>
+          <p>রিসার্চ, লেখা এবং Google ইকোসিস্টেমের সাথে ইন্টিগ্রেটেড AI সহকারী।</p>
+          <a href="#" class="tool-link">Learn More →</a>
+        </div>
+        <div class="tool-card">
+          <div class="tool-icon" style="--tc:#d97757">Cl</div>
+          <h3>Claude</h3>
+          <p>লম্বা কনটেন্ট, রাইটিং এবং বিশ্লেষণের জন্য নির্ভরযোগ্য AI Assistant।</p>
+          <a href="#" class="tool-link">Learn More →</a>
+        </div>
+        <div class="tool-card">
+          <div class="tool-icon" style="--tc:#00d2c6">Cp</div>
+          <h3>CapCut AI</h3>
+          <p>Reels ও Short Video এডিটিংকে সহজ করে তোলা AI-ভিত্তিক ভিডিও টুল।</p>
+          <a href="#" class="tool-link">Learn More →</a>
+        </div>
+        <div class="tool-card">
+          <div class="tool-icon" style="--tc:#ff5da2">+</div>
+          <h3>আরও AI Tools</h3>
+          <p>প্রতি সপ্তাহে নতুন নতুন AI Tools নিয়ে রিভিউ ও গাইড যোগ হচ্ছে।</p>
+          <a href="#" class="tool-link">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DIGITAL MARKETING TOPICS ===== -->
+  <section class="dm-section" id="digital-marketing">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Build your foundation</p>
+        <h2>Digital Marketing Topics</h2>
+      </div>
+
+      <div class="dm-grid">
+        <div class="dm-card">
+          <span class="dm-icon" aria-hidden="true">📱</span>
+          <h3>Social Media Marketing</h3>
+          <p>ব্র্যান্ড তৈরি করুন Facebook, Instagram ও অন্যান্য সোশ্যাল প্ল্যাটফর্মে।</p>
+        </div>
+        <div class="dm-card">
+          <span class="dm-icon" aria-hidden="true">👍</span>
+          <h3>Facebook Marketing</h3>
+          <p>Facebook Page, Group ও Ads দিয়ে অডিয়েন্সের কাছে পৌঁছান।</p>
+        </div>
+        <div class="dm-card">
+          <span class="dm-icon" aria-hidden="true">✍️</span>
+          <h3>Content Marketing</h3>
+          <p>মূল্যবান কনটেন্ট দিয়ে ট্রাস্ট ও অডিয়েন্স তৈরি করার কৌশল।</p>
+        </div>
+        <div class="dm-card">
+          <span class="dm-icon" aria-hidden="true">🔍</span>
+          <h3>SEO</h3>
+          <p>সার্চ ইঞ্জিনে র‍্যাংক করার বেসিক ও প্র্যাকটিক্যাল কৌশল।</p>
+        </div>
+        <div class="dm-card">
+          <span class="dm-icon" aria-hidden="true">✉️</span>
+          <h3>Email Marketing</h3>
+          <p>সরাসরি ইনবক্সে পৌঁছে কাস্টমার রিলেশন তৈরি করুন।</p>
+        </div>
+        <div class="dm-card">
+          <span class="dm-icon" aria-hidden="true">🎯</span>
+          <h3>Digital Advertising</h3>
+          <p>পেইড ক্যাম্পেইন দিয়ে দ্রুত ও নির্ভুলভাবে অডিয়েন্সে পৌঁছান।</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWSLETTER ===== -->
+  <section class="newsletter">
+    <div class="container newsletter-inner">
+      <div>
+        <h2>Stay Updated with Digital Skills</h2>
+        <p>Get the latest Digital Marketing and AI tips directly in your inbox.</p>
+      </div>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" required placeholder="you@example.com" aria-label="Email address">
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+      <p class="newsletter-note" id="newsletterNote" hidden>ধন্যবাদ! আপনি সফলভাবে সাবস্ক্রাইব করেছেন।</p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-copy">
+        <p class="eyebrow">Get in touch</p>
+        <h2>Contact</h2>
+        <p>প্রশ্ন, পরামর্শ বা কোলাবোরেশনের জন্য নির্দ্বিধায় মেসেজ পাঠান।</p>
+
+        <div class="social-row">
+          <a href="#" class="social-icon" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="19" height="19"><path fill="currentColor" d="M13.5 21v-7.5h2.5l.5-3h-3V8.4c0-.87.24-1.46 1.5-1.46H16.5V4.36C16.24 4.32 15.36 4.25 14.33 4.25c-2.15 0-3.63 1.31-3.63 3.72V10.5H8.2v3h2.5V21h2.8z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="19" height="19"><path fill="currentColor" d="M6.94 8.5H4.06V20h2.88V8.5zM5.5 4a1.67 1.67 0 100 3.33A1.67 1.67 0 005.5 4zM20 13.5c0-3.14-1.68-4.6-3.92-4.6-1.81 0-2.62 1-3.07 1.7V8.5H10.1V20h2.9v-6.06c0-1.6.3-3.14 2.28-3.14 1.95 0 1.98 1.82 1.98 3.24V20H20v-6.5z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" width="19" height="19"><path fill="currentColor" d="M21.6 7.9a2.7 2.7 0 00-1.9-1.9C18 5.5 12 5.5 12 5.5s-6 0-7.7.5A2.7 2.7 0 002.4 7.9 28 28 0 002 12a28 28 0 00.4 4.1 2.7 2.7 0 001.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 001.9-1.9A28 28 0 0022 12a28 28 0 00-.4-4.1zM10 15V9l5.2 3-5.2 3z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="19" height="19"><path fill="currentColor" d="M12 4.6c2.4 0 2.7 0 3.6.05 2.4.11 3.6 1.3 3.7 3.7.05.9.06 1.15.06 3.6s0 2.7-.06 3.6c-.11 2.4-1.3 3.6-3.7 3.7-.9.05-1.15.06-3.6.06s-2.7 0-3.6-.06c-2.4-.11-3.6-1.3-3.7-3.7C4.65 14.7 4.6 14.45 4.6 12s0-2.7.06-3.6c.11-2.4 1.3-3.6 3.7-3.7.9-.05 1.15-.06 3.6-.06zM12 3c-2.44 0-2.75 0-3.7.06-3.25.15-5.09 2-5.24 5.24C3 9.25 3 9.56 3 12s0 2.75.06 3.7c.15 3.25 2 5.09 5.24 5.24.95.05 1.26.06 3.7.06s2.75 0 3.7-.06c3.24-.15 5.1-2 5.24-5.24.06-.95.06-1.26.06-3.7s0-2.75-.06-3.7c-.14-3.24-2-5.09-5.24-5.24C14.75 3 14.44 3 12 3zm0 4.9A4.1 4.1 0 1012 16.1 4.1 4.1 0 0012 7.9zm0 6.77a2.67 2.67 0 110-5.35 2.67 2.67 0 010 5.35zm4.27-6.93a.96.96 0 100-1.92.96.96 0 000 1.92z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <label>Name<input type="text" name="name" required></label>
+          <label>Email<input type="email" name="email" required></label>
+        </div>
+        <label>Subject<input type="text" name="subject" required></label>
+        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-note" id="contactNote" hidden>ধন্যবাদ! আপনার মেসেজ পাঠানো হয়েছে।</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="#home" class="brand footer-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="30" height="30">
+            <circle cx="20" cy="20" r="3.2" fill="currentColor"/>
+            <circle cx="6" cy="10" r="2.4" fill="currentColor" opacity="0.85"/>
+            <circle cx="34" cy="10" r="2.4" fill="currentColor" opacity="0.85"/>
+            <circle cx="6" cy="30" r="2.4" fill="currentColor" opacity="0.55"/>
+            <circle cx="34" cy="30" r="2.4" fill="currentColor" opacity="0.55"/>
+            <path d="M20 20 L6 10 M20 20 L34 10 M20 20 L6 30 M20 20 L34 30" stroke="currentColor" stroke-width="1.3" opacity="0.6"/>
+          </svg>
+        </span>
+        <span class="brand-text">Digital AI Academy</span>
+      </a>
+      <p class="footer-tag">Digital Skills for a Smarter Future</p>
+      <p class="footer-founder">Founder: Nusrat Jahan Shraboni</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#ai-tools">AI Tools</a></li>
+        <li><a href="#digital-marketing">Digital Marketing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h4>Follow</h4>
+      <ul class="footer-social">
+        <li><a href="#">Facebook</a></li>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">YouTube</a></li>
+        <li><a href="#">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Digital AI Academy. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
